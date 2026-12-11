@@ -8,6 +8,7 @@
 - podcast at [Computer Layman](https://anchor.fm/computer-layman)
 - freelance at [Dankore Software LLC](https://dankoresoft.com)
 - blog at [dankore.com](https://dankore.com)
+- mentor new developers in Hausa and English at [DS Mentoring, software engineering mentorship](https://mentorship.dankoresoft.com/mentor)
 - youtube at [YouTube](https://www.youtube.com/user/dakore8)
 
 &nbsp;
